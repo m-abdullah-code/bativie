@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115.271" height="115.355" viewBox="0 0 115.271 115.355">
+    <defs>
+        <clipPath id="edjkc36r4a">
+            <path data-name="Rectangle 59" style="fill:none" d="M0 0h115.27v115.355H0z"/>
+        </clipPath>
+    </defs>
+    <g data-name="Group 273">
+        <g data-name="Group 270">
+            <g data-name="Group 269" style="clip-path:url(#edjkc36r4a)">
+                <path data-name="Path 249" d="M87.517 113.715H12.729V56.357m-11.636 1.05L57.4 1.093l56.313 56.314m-11.58 28.776V56.357m-13.4-45.818h13.4v24.752" transform="translate(.231 .231)" style="stroke-width:3.19px;stroke-linecap:round;stroke-linejoin:round;stroke:#fff;fill:none"/>
+            </g>
+        </g>
+        <path data-name="Rectangle 60" transform="rotate(-45 94.897 9.794)" style="fill:#fff" d="M0 0h62.378v27.332H0z"/>
+        <path data-name="Path 477" d="M0 0h62.378v27.332H0z" transform="rotate(-45 94.897 9.794)" style="stroke-width:2.328px;stroke-linecap:round;stroke-linejoin:round;stroke:#fff;fill:none"/>
+        <g data-name="Group 272">
+            <g data-name="Group 271" style="clip-path:url(#edjkc36r4a)">
+                <path data-name="Path 250" d="M19.507 72.928 34.159 87.58a2.7 2.7 0 0 0 3.827 0l20.575-20.569a8.941 8.941 0 0 1 12.649 0" transform="translate(4.123 13.608)" style="stroke-width:2.328px;stroke-linecap:round;stroke-linejoin:round;stroke:#fff;fill:none"/>
+                <path data-name="Line 4" transform="translate(75.331 80.618)" style="stroke-width:2.328px;stroke-linecap:round;stroke-linejoin:round;stroke:#fff;fill:none" d="m0 0 3.54 3.535"/>
+                <path data-name="Path 251" d="m92.337 97.3.594-.595a6.787 6.787 0 0 0 0-9.6L75.207 69.381 65.015 79.572l6.631 6.628 3.279 3.279 7.814 7.821a6.791 6.791 0 0 0 9.6 0" transform="translate(13.741 14.663)" style="fill:#fff"/>
+                <path data-name="Path 252" d="m92.337 97.3.594-.595a6.787 6.787 0 0 0 0-9.6L75.207 69.381 65.015 79.572 82.739 97.3a6.791 6.791 0 0 0 9.598 0z" transform="translate(13.741 14.663)" style="stroke-width:2.328px;stroke-linecap:round;stroke-linejoin:round;stroke:#fff;fill:none"/>
+                <path data-name="Line 5" transform="translate(39.533 44.528)" style="stroke:#e6007b;stroke-width:3.33px;stroke-linecap:round;stroke-linejoin:round;fill:none" d="M31.627 0 0 31.627"/>
+            </g>
+        </g>
+    </g>
+</svg>

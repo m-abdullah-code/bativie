@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="31.545" height="43.991" viewBox="0 0 31.545 43.991">
+    <defs>
+        <clipPath id="42a6ghjgua">
+            <path data-name="Path 506" d="M0 18.3h31.545v-43.992H0z" transform="translate(0 25.692)" style="fill:#e6007b"/>
+        </clipPath>
+    </defs>
+    <g data-name="Group 604">
+        <g data-name="Group 532" style="clip-path:url(#42a6ghjgua)">
+            <g data-name="Group 531">
+                <path data-name="Path 505" d="M6.561 0A15.771 15.771 0 0 0-9.212 15.773c0 13.554 12.936 28.218 15.773 28.218s15.774-14.663 15.774-28.218A15.771 15.771 0 0 0 6.561 0m0 22.069a6.3 6.3 0 1 1 6.3-6.3 6.3 6.3 0 0 1-6.3 6.3" transform="translate(9.211 -.001)" style="fill:#e6007b"/>
+            </g>
+        </g>
+    </g>
+</svg>

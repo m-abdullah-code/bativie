@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="34.545" height="33.744" viewBox="0 0 34.545 33.744">
+    <defs>
+        <clipPath id="842lpuw49a">
+            <path data-name="Path 509" d="M0 11.2h34.545v-33.747H0z" transform="translate(0 22.547)" style="fill:#8dbf46"/>
+        </clipPath>
+    </defs>
+    <g data-name="Group 605">
+        <g data-name="Group 537" style="clip-path:url(#842lpuw49a)">
+            <g data-name="Group 535">
+                <path data-name="Path 507" d="M5.731 2.866A8.636 8.636 0 0 1-2.9 11.5a8.641 8.641 0 0 1-8.64-8.634A8.641 8.641 0 0 1-2.9-5.771a8.636 8.636 0 0 1 8.631 8.637" transform="translate(20.177 5.771)" style="fill:#8dbf46"/>
+            </g>
+            <g data-name="Group 536">
+                <path data-name="Path 508" d="M11.463 4.478h-34.545a13.5 13.5 0 0 1 13.5-13.5h7.552a13.5 13.5 0 0 1 13.5 13.5" transform="translate(23.082 29.266)" style="fill:#8dbf46"/>
+            </g>
+        </g>
+    </g>
+</svg>

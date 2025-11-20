@@ -1,0 +1,4305 @@
+@media (max-width:1800px) {
+  header .top-header .img img {
+    max-width: 345px;
+    height: 85px;
+    object-fit: cover;
+  }
+
+  header .top-header .img p {
+    font-size: 33px;
+  }
+
+  header .nav-header nav ul li a {
+    font-size: 19px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 60px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img,
+  .ref-scroll .text-wrapper .img {
+    height: 750px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 125px 105px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 48px;
+  }
+
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 65px 90px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 90px;
+    padding-left: 150px;
+  }
+
+
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span {
+    font-size: 28px;
+  }
+
+  .heading h3 {
+    font-size: 28px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-1 .full_content .full .accordian-img img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 140px;
+    height: 175px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 170px;
+    height: 70px;
+    bottom: -26px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content h5,
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content p {
+    font-size: 23px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .img img {
+    width: 63px;
+    height: 63px;
+  }
+
+  .btn-learn-more {
+    max-width: 298px;
+  }
+
+  .location-con .bg-color .flx .col .img img {
+    width: 65px;
+    height: 90px;
+    object-fit: cover;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 175px;
+    height: 220px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 235px;
+  }
+
+  .team-mem {
+    margin-top: 215px;
+    margin-bottom: 50px;
+  }
+
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    max-width: 640px;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 920px;
+    height: 461px;
+  }
+
+  .local-authorities .img {
+    height: 900px;
+  }
+
+  .local-authorities .authorities .auth-flx .col1 .text-wrapper,
+  .local-authorities .authorities .auth-flx .col.col2 {
+    max-width: 625px;
+  }
+
+  .code-culture {
+    margin: 90px 0;
+  }
+
+  .code-culture .flx .col1 .img {
+    width: 180px;
+    height: 240px;
+  }
+
+  .code-culture .flx .col2 p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p {
+    margin-top: 25px;
+  }
+
+  .com-education .edu-flx .col2 {
+    padding-left: 90px;
+  }
+
+  .com-education .edu-flx {
+    display: flex;
+    height: 580px;
+  }
+
+  .com-project .pro-flx .col2 .img {
+    height: 450px;
+  }
+
+  .asked-us .us-flx .img1 {
+    max-width: 275px;
+    height: 85px;
+  }
+
+  .asked-us .us-flx .img2 {
+    max-width: 175px;
+    height: 175px;
+  }
+
+  .asked-us .us-flx .img3 {
+    width: 235px;
+    height: 125px;
+  }
+
+  .com-constraction .cons-flx .col1 .img {
+    height: 610px;
+  }
+
+  .asked-us .us-flx .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    margin: 0 90px;
+  }
+
+  .sponsorships .container-fluidss {
+    margin-left: 90px;
+  }
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 90px;
+    margin-right: 90px;
+  }
+
+
+
+
+
+
+
+
+}
+
+@media (max-width:1700px) {
+  header .top-header .img {
+    margin: 50px 95px 10px;
+  }
+
+  header .top-header .img {
+    margin: 50px 80px 10px;
+  }
+
+  header .top-header .img img {
+    max-width: 340px;
+    height: 80px;
+  }
+
+  header .top-header .img p {
+    font-size: 32px;
+  }
+
+  header .nav-header nav ul li a {
+    font-size: 18px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 58px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img,
+  .ref-scroll .text-wrapper .img {
+    height: 700px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 585px;
+    margin-left: 80px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 80px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 80px;
+    margin-right: 80px;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    margin: 0 80px;
+  }
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 60px 80px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 80px;
+  }
+
+
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 90px 80px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 55px 90px 50px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 75px 90px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 50px 90px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 64px 30px 30px 90px;
+  }
+
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 46px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span {
+    font-size: 26px;
+  }
+
+  .mob-qualified .flx .img {
+    height: 420px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 580px;
+    margin-top: 20px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p,
+  .economic-activity .flx .bg-color .text-wrapper .content p,
+  .news-program .new-flx .col1 .text-wrapper p,
+  .professional-team .flx p,
+  .professional-team .flx p span,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .code-culture .flx .col2 p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p,
+  .com-constraction .cons-flx .col p,
+  .local-authorities .authorities .auth-flx ul li,
+  .com-plateform p,
+  .exp-cate .bg-color .flx .col h5,
+  .exp-cate .bg-color .flx .col p,
+  .exp-video1 .flx .col1 .content p,
+  .exp-items .exp-flx .col .text-content p,
+  .exp-assurance .flx .col .text-wrapper p,
+  .sponsorships .spon-flx .col.col1 .text-wrapper p,
+  .link-arrows .arrow-flx .img p,
+  .ref-scroll .text-wrapper .detail .col .content h5 {
+    font-size: 18px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper .content p {
+    margin-top: 10px;
+  }
+
+  .heading h3 {
+    font-size: 26px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 550px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper {
+    max-width: 660px;
+    margin-left: 75px;
+    margin-right: 50px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-1 .full_content .full .accordian-img img {
+    width: 105px;
+    height: 105px;
+  }
+
+  .horizontal-accordian #reseaux_sociaux {
+    height: 700px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 130px;
+    height: 160px;
+    margin-left: 15px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 155px;
+    height: 60px;
+    bottom: -26px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content h5,
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content p {
+    font-size: 21px;
+  }
+
+  .horizontal-accordian .accordeon .link .full_content {
+    top: 80px;
+    left: 0;
+    right: 0;
+    max-width: 690px;
+    margin: auto;
+  }
+
+  .horizontal-accordian .link .heading {
+    z-index: 99;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .img img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .horizontal-accordian .accordeon .link .full_content {
+    top: 80px;
+    left: 0;
+    right: 0;
+    max-width: 670px;
+    margin: auto;
+    transform: skewX(7deg);
+  }
+
+  .slider-trust {
+    margin-top: 60px;
+  }
+
+  .slider-trust .slide .img {
+    max-width: 191px;
+    height: 100px;
+  }
+
+  .slider-trust .slide .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: scale-down;
+  }
+
+  .slider-trust .heading {
+    margin-bottom: 30px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper,
+  .com-project .pro-flx .col1 .text-wrapper,
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    margin-left: 80px;
+  }
+
+  footer .container-fluidss {
+    margin-left: 80px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper p {
+    margin-top: 24px;
+  }
+
+  .professional-team .flx .col-color .content p img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .professional-team .flx .col-color .content p {
+    gap: 40px;
+    margin-top: 25px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .team-category .cate-flx .cat-1 .img img {
+    width: 150px;
+    height: 155px;
+  }
+
+  .team-category .cate-flx .cat-2 .img img {
+    width: 145px;
+    height: 170px;
+  }
+
+  .team-category .cate-flx .cat-3 .img img {
+    width: 135px;
+    height: 170px;
+  }
+
+  .team-category .cate-flx .cat-4 .img img {
+    width: 130px;
+    height: 150px;
+  }
+
+  .team-mem .container-fluidss {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    max-width: 610px;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 865px;
+    height: 445px;
+  }
+
+  .local-authorities .img {
+    height: 875px;
+  }
+
+  .code-culture {
+    margin: 80px 0;
+  }
+
+  .com-project .pro-flx .col1 .text-wrapper {
+    max-width: 675px;
+  }
+
+  .local-authorities .authorities .bg-color {
+    margin-left: -2%;
+  }
+
+  .com-constraction .cons-flx .col1 .img {
+    margin-left: -6%;
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 580px;
+    margin-left: 77px;
+  }
+
+  .ref-scroll .container-fluidss,
+  .ref-banner1 .container-fluidss,
+  .link-arrows .container-fluidss {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+
+
+
+}
+
+@media (max-width:1600px) {
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 580px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-1 .full_content .full .accordian-img img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .professional-team .flx .col-color .content p img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .professional-team .flx .col-color .content p {
+    gap: 35px;
+    margin-top: 25px;
+  }
+
+  .professional-team .flx .col-color .content p span {
+    max-width: 445px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper {
+    max-width: 585px;
+    margin-left: 75px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 {
+    margin-top: 20px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 img {
+    width: 105px;
+    height: 105px;
+  }
+
+  .team-category .cate-flx .cat-1 .img img {
+    width: 130px;
+    height: 135px;
+  }
+
+  .team-category .cate-flx .cat-2 .img img {
+    width: 130px;
+    height: 145px;
+  }
+
+  .team-category .cate-flx .cat-3 .img img {
+    width: 135px;
+    height: 150px;
+  }
+
+  .team-category .cate-flx .cat-4 .img img {
+    width: 120px;
+    height: 140px;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper .img img {
+    width: 190px;
+    height: 190px;
+  }
+
+  .team-category .cate-flx .col.cat-4:hover .text-wrapper {
+    transform: translate(-95%, -109%);
+    z-index: 25;
+  }
+
+  .team-mem {
+    margin-top: 200px;
+    margin-bottom: 50px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 165px;
+    height: 205px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 222px;
+    height: 90px;
+  }
+
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    max-width: 531px;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 810px;
+    height: 375px;
+  }
+
+  .local-authorities .img {
+    height: 785px;
+  }
+
+  .local-authorities .authorities .auth-flx .col1 .text-wrapper,
+  .local-authorities .authorities .auth-flx .col.col2 {
+    max-width: 570px;
+  }
+
+  .code-culture {
+    margin: 70px 0;
+  }
+
+  .code-culture .flx .col1 .img {
+    width: 170px;
+    height: 230px;
+  }
+
+  .code-culture .flx .col2 p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p {
+    margin-top: 20px;
+  }
+
+  .com-education .edu-flx .col2 .text-wrapper {
+    max-width: 575px;
+  }
+
+  .com-education .edu-flx {
+    display: flex;
+    height: 545px;
+  }
+
+  .com-project .pro-flx .col1 .text-wrapper {
+    max-width: 575px;
+  }
+
+  .btn-contact {
+    height: 62px;
+    max-width: 265px;
+  }
+
+  .btn-contact:hover::before {
+    width: 103%;
+  }
+
+  .btn-contact::before {
+    height: 62px;
+  }
+
+  .asked-us .us-flx .heading {
+    margin-left: 70px;
+  }
+
+  .asked-us .us-flx .img1 {
+    max-width: 245px;
+    height: 78px;
+  }
+
+  .asked-us .us-flx .img2 {
+    max-width: 160px;
+    height: 160px;
+  }
+
+  .asked-us .us-flx .img3 {
+    width: 220px;
+    height: 110px;
+  }
+
+  .asked-us .us-flx .col .bg-color {
+    height: 335px;
+    width: 227px;
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 560px;
+    margin-left: 75px;
+  }
+
+  .com-constraction .cons-flx .col1 .img {
+    height: 545px;
+  }
+
+  .exp-video1 .flx .col1 .content {
+    margin-top: 25px;
+    max-width: 535px;
+  }
+
+  .exp-cate .bg-color .flx .col .img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .exp-video1 .flx .col.col1 {
+    height: 600px;
+  }
+
+  .exp-cate .bg-color .flx .col .content {
+    max-width: 165px;
+  }
+
+
+
+
+
+
+
+
+}
+
+@media (max-width:1500px) {
+  header .top-header .img img {
+    max-width: 275px;
+    height: 75px;
+    object-fit: contain;
+  }
+
+  header .top-header .img p {
+    font-size: 30px;
+  }
+
+  header .top-header .img {
+    margin: 40px 70px 10px;
+  }
+
+  header .nav-header nav ul li a {
+    font-size: 16px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 54px;
+  }
+
+  .hero-section .text-wrapper,
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 70px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 70px;
+    margin-right: 70px;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    margin: 0 70px;
+  }
+
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 55px 70px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 70px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 70px 70px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 50px 70px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 65px 70px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 50px 70px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 60px 25px 25px 70px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 42px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span,
+  .ref-banner1 .banner-flx .col ul li,
+  .ref-banner1 .banner-flx .col p {
+    font-size: 24px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p,
+  .economic-activity .flx .bg-color .text-wrapper .content p,
+  .news-program .new-flx .col1 .text-wrapper p,
+  .professional-team .flx p,
+  .professional-team .flx p span,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .code-culture .flx .col2 p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p,
+  .com-constraction .cons-flx .col p,
+  .local-authorities .authorities .auth-flx ul li,
+  .com-plateform p,
+  .exp-cate .bg-color .flx .col h5,
+  .exp-cate .bg-color .flx .col p,
+  .exp-video1 .flx .col1 .content p,
+  .exp-items .exp-flx .col .text-content p,
+  .exp-assurance .flx .col .text-wrapper p,
+  .sponsorships .spon-flx .col.col1 .text-wrapper p,
+  .link-arrows .arrow-flx .img p,
+  .ref-scroll .text-wrapper .detail .col .content h5 {
+    font-size: 16px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 505px;
+    margin-top: 15px;
+  }
+
+  .mob-qualified .flx .img {
+    height: 370px;
+  }
+
+  .heading h3 {
+    font-size: 24px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 425px;
+  }
+
+  .horizontal-accordian .accordeon .link .full_content .full .accordian-img {
+    margin-top: 25px;
+    gap: 50px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 115px;
+    height: 140px;
+    margin-left: 10px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 129px;
+    height: 60px;
+    bottom: -20px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx {
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .col .text-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content h5,
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content p {
+    font-size: 19px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx.flx-2 {
+    margin-top: 20px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-3 .img {
+    gap: 30px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-3 .img img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .img img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 560px;
+  }
+
+  .horizontal-accordian .link.link-4 .heading {
+    transform: rotate(-90deg) translate(47%, -125px);
+  }
+
+  .horizontal-accordian .link.link-1 .heading {
+    transform: rotate(-90deg) translate(48%, -225px);
+  }
+
+  .horizontal-accordian .link.link-2 .heading {
+    transform: rotate(-90deg) translate(47%, -155px);
+  }
+
+  .horizontal-accordian .link.link-3 .heading {
+    transform: rotate(-90deg) translate(48%, -265px);
+  }
+
+  .slider-trust {
+    margin-top: 50px;
+    margin-bottom: 30px;
+  }
+
+  footer .container-fluidss,
+  .mob-qualified .flx .col .text-wrapper,
+  .com-project .pro-flx .col1 .text-wrapper,
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    margin-left: 70px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper {
+    max-width: 600px;
+    margin-left: 60px;
+    margin-right: 50px;
+  }
+
+  footer .footer-flx .col1 .flx .sub-col .text-wrapper img {
+    width: 20px;
+    height: 30px;
+  }
+
+  footer .footer-flx .col2 .flx .sub-col .text-wrapper img,
+  footer .footer-flx .col3 .flx .sub-col img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper {
+    max-width: 600px;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 735px;
+    height: 375px;
+  }
+
+  .local-authorities .authorities .auth-flx .col1 .text-wrapper,
+  .local-authorities .authorities .auth-flx .col.col2 {
+    max-width: 535px;
+  }
+
+  .com-education .edu-flx .col2 {
+    padding-left: 80px;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 685px;
+    height: 375px;
+  }
+
+  .exp-video1 .flx .col1 .content {
+    margin-top: 15px;
+    max-width: 535px;
+  }
+
+
+
+
+}
+
+@media (max-width: 1400px) {
+  header .top-header .img {
+    margin: 30px 60px 10px;
+  }
+
+  header .top-header .img {
+    margin: 30px 60px 10px;
+  }
+
+  header .top-header .img p {
+    font-size: 28px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 50px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 545px;
+    margin-left: 60px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 60px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 60px;
+    margin-right: 60px;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    margin: 0 60px;
+  }
+
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 50px 60px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 60px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img,
+  .ref-scroll .text-wrapper .img {
+    height: 650px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 60px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 50px 60px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 60px 60px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 45px 60px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 50px 25px 25px 60px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 465px;
+    margin-top: 10px;
+  }
+
+  .mob-qualified .flx .img {
+    height: 355px;
+  }
+
+  .heading h3 {
+    font-size: 22px;
+  }
+
+  .social-media .flx .img img {
+    width: 90px;
+    height: 75px;
+    object-fit: contain;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper {
+    max-width: 525px;
+    margin-left: 60px;
+    margin-right: 50px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 400px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 38px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span,
+  .ref-banner1 .banner-flx .col ul li,
+  .ref-banner1 .banner-flx .col p {
+    font-size: 22px;
+  }
+
+  .horizontal-accordian .accordeon .link .full_content {
+    top: 50px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-1 .full_content .full .accordian-img img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .horizontal-accordian .accordeon .link .full_content .full .accordian-img {
+    margin-top: 25px;
+    gap: 42px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 100px;
+    height: 125px;
+    margin-left: 10px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img {
+    position: relative;
+    width: 100%;
+    text-align: center;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 129px;
+    height: 60px;
+    bottom: -20px;
+    margin: auto;
+    left: 0;
+    right: 0;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .content {
+    margin-top: 30px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content h5,
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content p {
+    font-size: 17px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-3 .img img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .img {
+    gap: 30px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .img img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .full {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .horizontal-accordian #reseaux_sociaux {
+    height: 600px;
+  }
+
+  .horizontal-accordian #reseaux_sociaux {
+    max-width: 95vw;
+  }
+
+  footer .container-fluidss,
+  .mob-qualified .flx .col .text-wrapper,
+  .com-project .pro-flx .col1 .text-wrapper,
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    margin-left: 60px;
+  }
+
+  footer .footer-flx .col1 .flx .sub-col .text-wrapper,
+  footer .footer-flx .col2 .flx .sub-col .text-wrapper {
+    gap: 15px;
+  }
+
+  .economic-activity .flx .col.col-img {
+    margin-left: -16%;
+  }
+
+  .professional-team .flx .col-color .content p img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .professional-team .flx .col-color .content p span {
+    max-width: 375px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper {
+    max-width: 495px;
+    margin-left: 60px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .team-category .cate-flx .cat-1 .img img {
+    width: 120px;
+    height: 125px;
+  }
+
+  .team-category .cate-flx .cat-2 .img img {
+    width: 120px;
+    height: 135px;
+  }
+
+  .team-category .cate-flx .cat-3 .img img {
+    width: 125px;
+    height: 140px;
+  }
+
+  .team-category .cate-flx .cat-4 .img img {
+    width: 110px;
+    height: 125px;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper {
+    transform: translate(35%, -108%);
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper .img img {
+    width: 175px;
+    height: 175px;
+  }
+
+  .team-category .cate-flx .col.cat-2:hover .text-wrapper {
+    transform: translate(-13%, -108%);
+  }
+
+  .team-category .cate-flx .col.cat-3:hover .text-wrapper {
+    transform: translate(-65%, -107%);
+  }
+
+  .team-category .cate-flx .col.cat-4:hover .text-wrapper {
+    transform: translate(-105%, -109%);
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 145px;
+    height: 175px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 175px;
+    height: 75px;
+    margin: auto;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img {
+    text-align: left;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 115px;
+    height: 140px;
+    margin-left: 33px;
+  }
+
+  .team-mem {
+    margin-top: 160px;
+    margin-bottom: 50px;
+  }
+
+  .team-category .cate-flx .col {
+    max-width: 378px;
+    min-height: 230px;
+  }
+
+  .team-category .cate-flx .col {
+    max-width: 250px;
+    min-height: 230px;
+    margin: auto;
+  }
+
+  .local-authorities .img {
+    height: 700px;
+  }
+
+  .local-authorities .authorities .bg-color {
+    max-width: 95%;
+  }
+
+  .local-authorities .authorities .auth-flx .col1 .text-wrapper,
+  .local-authorities .authorities .auth-flx .col.col2 {
+    max-width: 510px;
+  }
+
+  .code-culture {
+    margin: 50px 0 65px;
+  }
+
+  .com-education .edu-flx .col1 {
+    margin-left: -3%;
+    max-width: 50%;
+  }
+
+  .com-education .edu-flx .col2 .text-wrapper {
+    max-width: 490px;
+  }
+
+  .com-education .edu-flx {
+    display: flex;
+    height: 475px;
+  }
+
+  .com-project .pro-flx .col1 .text-wrapper {
+    max-width: 490px;
+  }
+
+  .com-project .pro-flx .col2 .img {
+    height: 415px;
+  }
+
+  .asked-us .us-flx {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+  }
+
+  .asked-us .us-flx .img1 {
+    max-width: 215px;
+    height: 70px;
+  }
+
+  .asked-us .us-flx .img2 {
+    max-width: 135px;
+    height: 140px;
+  }
+
+  .asked-us .us-flx .img3 {
+    width: 195px;
+    height: 95px;
+  }
+
+  .com-constraction .cons-flx .col1 .img {
+    height: 460px;
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 490px;
+    margin-left: 65px;
+  }
+
+  .horizontal-accordian .link.link-1 .heading {
+    transform: rotate(-90deg) translate(48%, -205px);
+  }
+
+  .horizontal-accordian .link.link-2 .heading {
+    transform: rotate(-90deg) translate(47%, -140px);
+  }
+
+  .horizontal-accordian .link.link-3 .heading {
+    transform: rotate(-90deg) translate(48%, -240px);
+  }
+
+  .horizontal-accordian .link.link-4 .heading {
+    transform: rotate(-90deg) translate(47%, -110px);
+  }
+
+
+
+
+}
+
+@media (max-width: 1300px) {
+  header .top-header .img {
+    margin: 20px 50px 10px;
+  }
+
+  header .top-header .img img {
+    max-width: 250px;
+    height: 65px;
+  }
+
+  header .top-header .img p {
+    font-size: 26px;
+  }
+
+  header .nav-header nav ul li a {
+    font-size: 14px;
+  }
+
+  header .nav-header nav ul li {
+    max-width: 175px;
+    padding: 0 10px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 45px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 475px;
+    margin-left: 50px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 50px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    margin: 0 50px;
+  }
+
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 45px 50px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 50px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img,
+  .ref-scroll .text-wrapper .img {
+    height: 600px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 50px 50px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 40px 50px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 50px 50px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 40px 50px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 50px 25px 25px 50px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 34px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span,
+  .ref-banner1 .banner-flx .col ul li,
+  .ref-banner1 .banner-flx .col p {
+    font-size: 20px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper {
+    max-width: 485px;
+  }
+
+  .mob-qualified .flx .img {
+    height: 335px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper {
+    max-width: 475px;
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 430px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-1 .full_content .full .accordian-img img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 500px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx {
+    gap: 40px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content h5,
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content p {
+    font-size: 16px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-3 .img img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+  }
+
+  .horizontal-accordian .accordeon .link .heading img {
+    width: 45px;
+    height: 40px;
+  }
+
+  .slider-trust {
+    margin-top: 45px;
+    margin-bottom: 30px;
+  }
+
+  .slider-trust .slide .img {
+    max-width: 175px;
+    height: 90px;
+  }
+
+  footer .container-fluidss,
+  .mob-qualified .flx .col .text-wrapper,
+  .com-project .pro-flx .col1 .text-wrapper,
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    margin-left: 50px;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper {
+    transform: translate(17%, -145%);
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper .img img {
+    width: 165px;
+    height: 165px;
+  }
+
+  .team-category .cate-flx .col.cat-2:hover .text-wrapper {
+    transform: translate(-25%, -145%);
+  }
+
+  .team-category .cate-flx .col.cat-3:hover .text-wrapper {
+    transform: translate(-65%, -145%);
+  }
+
+  .team-category .cate-flx .col.cat-4:hover .text-wrapper {
+    transform: translate(-105%, -145%);
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 105px;
+    height: 130px;
+    margin-left: 25px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 155px;
+    height: 70px;
+    margin: auto;
+  }
+
+  .team-mem {
+    margin-top: 145px;
+    margin-bottom: 45px;
+  }
+
+  .exp-video1 .flx .col1 .content {
+    margin-top: 15px;
+    max-width: 430px;
+  }
+
+  .exp-video1 .flx .col.col1 {
+    height: 500px;
+  }
+
+  .exp-items .exp-flx .col1 p {
+    max-width: 333px;
+  }
+
+  .exp-items .exp-flx .col {
+    max-width: 330px;
+  }
+
+  .btn-contact {
+    height: 60px;
+    max-width: 210px;
+  }
+
+  .btn-contact::before {
+    height: 60px;
+  }
+
+  .exp-cate .bg-color .flx {
+    gap: 10px;
+  }
+
+  .horizontal-accordian .link.link-1 .heading {
+    transform: rotate(-90deg) translate(48%, -180px);
+  }
+
+  .horizontal-accordian .link.link-2 .heading {
+    transform: rotate(-90deg) translate(47%, -120px);
+  }
+
+  .horizontal-accordian .link.link-3 .heading {
+    transform: rotate(-90deg) translate(48%, -210px);
+  }
+
+  .horizontal-accordian .link.link-4 .heading {
+    transform: rotate(-90deg) translate(47%, -100px);
+  }
+
+
+
+
+
+
+}
+
+@media (max-width: 1200px) {
+  header .top-header .img img {
+    max-width: 230px;
+    height: 62px;
+  }
+
+  header .top-header .img p {
+    font-size: 24px;
+  }
+
+  header .top-header .img {
+    margin: 20px 40px 10px;
+  }
+
+  header .nav-header nav ul li a {
+    font-size: 12px;
+  }
+
+  header .nav-header nav ul {
+    display: flex;
+    justify-content: center;
+    height: 42px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 40px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img,
+  .ref-scroll .text-wrapper .img {
+    height: 500px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 400px;
+    margin-left: 40px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 40px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    margin: 0 40px;
+  }
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 40px 40px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 40px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 45px 40px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 40px 40px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 40px 40px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 40px 40px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 40px 20px 20px 40px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 34px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span,
+  .ref-banner1 .banner-flx .col ul li,
+  .ref-banner1 .banner-flx .col p {
+    font-size: 18px;
+  }
+
+  footer .container-fluidss,
+  .mob-qualified .flx .col .text-wrapper,
+  .com-project .pro-flx .col1 .text-wrapper,
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    margin-left: 40px;
+  }
+
+  .heading h3 {
+    font-size: 20px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 420px;
+    margin-top: 10px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p,
+  .economic-activity .flx .bg-color .text-wrapper .content p,
+  .news-program .new-flx .col1 .text-wrapper p,
+  .professional-team .flx p,
+  .professional-team .flx p span,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .code-culture .flx .col2 p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p,
+  .com-constraction .cons-flx .col p,
+  .local-authorities .authorities .auth-flx ul li,
+  .com-plateform p,
+  .exp-cate .bg-color .flx .col p,
+  .exp-video1 .flx .col1 .content p,
+  .exp-items .exp-flx .col .text-content p,
+  .exp-assurance .flx .col .text-wrapper p,
+  .sponsorships .spon-flx .col.col1 .text-wrapper p {
+    font-size: 15px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper .content {
+    margin-top: 15px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 435px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-1 .full_content .full .accordian-img img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content h5,
+  .horizontal-accordian .accordeon .link.link-2 .team-mem .team-flx .col .text-wrapper .content p {
+    font-size: 15px;
+  }
+
+  .horizontal-accordian .accordeon .link.link-3 .img img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+  }
+
+  .horizontal-accordian .accordeon .link.link-4 .img img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .slider-trust .slide .img {
+    max-width: 160px;
+    height: 80px;
+  }
+
+  footer p,
+  footer a {
+    font-size: 14px;
+  }
+
+  footer p,
+  footer a {
+    font-size: 14px;
+    font-weight: 500;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: normal;
+    letter-spacing: normal;
+    text-align: left;
+    color: var(--white);
+  }
+
+  footer .footer-flx .col2 .flx .sub-col .text-wrapper img,
+  footer .footer-flx .col3 .flx .sub-col img {
+    width: 27px;
+    height: 27px;
+  }
+
+  footer .footer-flx .col1 .flx .sub-col .text-wrapper,
+  footer .footer-flx .col2 .flx .sub-col .text-wrapper {
+    gap: 10px;
+  }
+
+  footer .footer-flx .col3 .flx .sub-col {
+    gap: 10px;
+    padding-right: 10px;
+  }
+
+  .professional-team .flx .col-color .content p img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .professional-team .flx .col.col-color {
+    margin-left: -2%;
+  }
+
+  .professional-team .flx .col-img .text-wrapper {
+    max-width: 435px;
+    margin-left: 50px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .team-category .cate-flx .cat-1 .img img {
+    width: 105px;
+    height: 115px;
+  }
+
+  .team-category .cate-flx .cat-2 .img img {
+    width: 110px;
+    height: 119px;
+  }
+
+  .team-category .cate-flx .cat-3 .img img {
+    width: 115px;
+    height: 115px;
+  }
+
+  .team-category .cate-flx .cat-4 .img img {
+    width: 105px;
+    height: 119px;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper .img img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .team-mem {
+    margin-top: 140px;
+    margin-bottom: 45px;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 600px;
+    height: 375px;
+  }
+
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    max-width: 455px;
+  }
+
+  .local-authorities .authorities .auth-flx .col1 .text-wrapper,
+  .local-authorities .authorities .auth-flx .col.col2 {
+    max-width: 435px;
+  }
+
+  .local-authorities .img {
+    height: 600px;
+  }
+
+  .code-culture .container-fluidss {
+    max-width: 720px;
+    margin: auto;
+  }
+
+  .code-culture .flx .col1 .img {
+    width: 155px;
+    height: 165px;
+  }
+
+  .com-education .edu-flx .col2 .text-wrapper {
+    max-width: 435px;
+  }
+
+  .com-education .edu-flx .col2 {
+    padding-left: 50px;
+  }
+
+  .code-culture .flx .col2 p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p {
+    margin-top: 15px;
+  }
+
+  .com-project .pro-flx .col1 .text-wrapper {
+    max-width: 450px;
+  }
+
+  .btn-contact {
+    height: 48px;
+    max-width: 185px;
+  }
+
+  .btn-contact::before {
+    height: 48px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper {
+    max-width: 415px;
+  }
+
+  .asked-us .us-flx .img1 {
+    max-width: 165px;
+    height: 75px;
+  }
+
+  .asked-us .us-flx .img2 {
+    max-width: 130px;
+    height: 125px;
+  }
+
+  .asked-us .us-flx .img3 {
+    width: 165px;
+    height: 81px;
+  }
+
+  .asked-us .us-flx .heading {
+    margin-left: 30px;
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 415px;
+    margin-left: 54px;
+  }
+
+  .com-constraction .cons-flx .col1 .img {
+    height: 390px;
+  }
+
+  .ref-scroll .text-wrapper .detail .col {
+    padding: 16px 0;
+    padding-right: 5px;
+    padding-left: 15px;
+  }
+
+  .ref-scroll .heading h2::before,
+  .ref-scroll .heading h2 span::before,
+  .ref-scroll .heading h2 span::after {
+    top: 0;
+  }
+
+  .ref-scroll .heading h2 {
+    height: 30px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 60px;
+  }
+
+  .exp-video1 .flx .col.col1 {
+    height: 450px;
+  }
+
+
+
+
+}
+
+@media (max-width:1040px) {
+  .nav-header nav {
+    display: none;
+  }
+
+  header .nav-header .menu-icon,
+  header .nav-header .sidebar {
+    display: block;
+  }
+
+  header .top-header .img p {
+    display: none;
+  }
+
+  header .top-header .img {
+    margin: 10px 40px 10px;
+  }
+
+  header {
+    min-height: 67px;
+  }
+
+  header.shadow .top-header .img {
+    opacity: 1;
+    height: 100%;
+    margin-left: 40px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+
+  header.shadow .hc-nav-trigger {
+    top: 0;
+    bottom: 0;
+  }
+
+  header .top-header .img img {
+    max-width: 220px;
+    height: 57px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 36px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img {
+    height: 465px;
+  }
+
+  .ref-scroll .text-wrapper .img {
+    height: 443px;
+  }
+
+  .bativie-intro .bg-color .flx {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 23px;
+  }
+
+  .bativie-intro .bg-color .flx .col:nth-child(1) {
+    max-width: 485px;
+    width: 100%;
+  }
+
+  .mob-qualified .flx {
+    display: flex;
+    align-items: center;
+    overflow: clip;
+    flex-direction: column-reverse;
+    gap: 75px;
+  }
+
+  .mob-qualified .flx .col.col-skew {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .mob-qualified .flx .img {
+    max-width: 100%;
+    transform: skewX(0);
+  }
+
+  .mob-qualified .flx .img::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 9px;
+    background-color: var(--pink7b);
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+
+  .mob-qualified .flx .img::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 9px;
+    background-color: var(--green46);
+    left: 0;
+    right: 0;
+    bottom: -15px;
+  }
+
+  .mob-qualified .flx .img {
+    max-width: 100%;
+    transform: skewX(0);
+    transform: skewY(7deg);
+    margin-top: -7%;
+    height: 450px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 510px;
+    margin-top: 10px;
+    line-height: 24px;
+  }
+
+  .economic-activity .flx {
+    flex-direction: column;
+    overflow: unset;
+  }
+
+  .economic-activity {
+    margin-top: 30px;
+  }
+
+  .economic-activity .flx .col.col-img .img {
+    transform: skewY(-7deg);
+  }
+
+  .economic-activity .flx .col.col-img {
+    margin-left: 0;
+  }
+
+  .economic-activity .flx .col.col-img .img {
+    transform: unset;
+    margin-left: -38%;
+    margin-top: 0%;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 93%, 0 100%);
+  }
+
+  .economic-activity .flx .col.bg-color {
+    background-color: var(--yellow03);
+    display: flex;
+    align-items: center;
+    margin-right: 0;
+    transform: skewY(-7deg);
+    margin-top: -8%;
+    min-height: 436px;
+    height: 100%;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 475px;
+    margin: auto;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper {
+    transform: skewY(7deg);
+    padding: 55px 0 30px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p,
+  .economic-activity .flx .bg-color .text-wrapper .content p,
+  .news-program .new-flx .col1 .text-wrapper p,
+  .professional-team .flx p,
+  .professional-team .flx p span,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .code-culture .flx .col2 p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p,
+  .com-constraction .cons-flx .col p,
+  .local-authorities .authorities .auth-flx ul li,
+  .com-plateform p,
+  .exp-cate .bg-color .flx .col p,
+  .exp-video1 .flx .col1 .content p,
+  .exp-items .exp-flx .col .text-content p,
+  .exp-assurance .flx .col .text-wrapper p,
+  .sponsorships .spon-flx .col.col1 .text-wrapper p {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  /* 
+  .horizontal-accordian .container-fluidss #reseaux_sociaux {
+    transform: skewX(0);
+    transform: rotate(90deg) translateX(19%);
+    margin-right: 0;
+  } */
+  footer .footer-flx {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    row-gap: 40px;
+  }
+
+  footer .footer-flx .col {
+    box-sizing: border-box;
+  }
+
+  footer .footer-flx .col.col1,
+  footer .footer-flx .col.col2 {
+    width: 50%;
+    padding: 10px;
+  }
+
+  footer .footer-flx .col.col3 {
+    width: 100%;
+    padding: 10px;
+  }
+
+  footer .footer-flx .flx {
+    display: flex;
+    justify-content: center;
+  }
+
+  .contact-us .bg-color .flx {
+    flex-direction: column;
+    gap: 20px;
+    max-width: 580px;
+    margin: auto;
+  }
+
+  .location-con .bg-color .flx .col .img img {
+    width: 55px;
+    height: 70px;
+    object-fit: contain;
+  }
+
+  .member-con .flx .img img {
+    width: 75px;
+    height: 72px;
+    object-fit: contain;
+  }
+
+  .social-media .flx .img img {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+  }
+
+  .location-con .bg-color .flx,
+  .member-con .flx,
+  .social-media .flx {
+    flex-direction: column;
+    max-width: 580px;
+    margin: auto;
+  }
+
+  .location-con .bg-color .flx .col.loc1::after,
+  .member-con .flx .mem1::after,
+  .social-media .flx .col::after {
+    display: none;
+  }
+
+  .location-con .bg-color .flx .col.loc1,
+  .member-con .flx .mem1,
+  .social-media .flx .col.soc1,
+  .social-media .flx .col.soc2 {
+    position: relative;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+  }
+
+  .bativie-team .bg-color .flx {
+    display: flex;
+    justify-content: space-between;
+    max-width: 485px;
+    flex-direction: column;
+    margin: auto;
+    gap: 15px;
+  }
+
+  .professional-team .flx {
+    display: flex;
+    overflow: unset;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .professional-team .flx .col.col-color {
+    margin-left: 0%;
+  }
+
+  .professional-team .flx .col.col-color {
+    margin-left: 0%;
+    width: 100%;
+    transform: skewY(-7deg);
+  }
+
+  .professional-team .flx .col-color .bg-color::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 8px;
+    background-color: var(--pink7b);
+    bottom: -15px;
+    right: 0;
+    top: unset;
+  }
+
+  .professional-team .flx .col-color .bg-color::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 8px;
+    background-color: var(--orange03);
+    top: unset;
+    right: 0;
+    bottom: 0;
+  }
+
+  .professional-team .bg-color .heading,
+  .professional-team .flx .col-color .content {
+    transform: skewy(7deg);
+    max-width: 440px;
+    margin: auto;
+  }
+
+  .professional-team .bg-color .heading {
+    margin-top: 35px;
+  }
+
+  .professional-team .flx .col-color .content {
+    margin-bottom: 40px;
+  }
+
+  .professional-team .heading h3 {
+    transform: unset;
+  }
+
+  .professional-team .flx .col-color .content p img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper {
+    max-width: 435px;
+    margin-left: 0;
+    margin-top: 125px;
+  }
+
+  .professional-team .flx .col-img p:nth-child(3) {
+    max-width: 325px;
+    margin: auto;
+    margin-right: 0;
+  }
+
+  .team-category .cate-flx {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .team-category {
+    margin-top: 50px;
+    position: relative;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper,
+  .team-category .cate-flx .col.cat-2:hover .text-wrapper,
+  .team-category .cate-flx .col.cat-3:hover .text-wrapper,
+  .team-category .cate-flx .col.cat-4:hover .text-wrapper {
+    transform: unset;
+    position: unset;
+  }
+
+  .team-category .cate-flx .col:active .text-wrapper,
+  .team-category .cate-flx .col.cat-2:active .text-wrapper,
+  .team-category .cate-flx .col.cat-3:active .text-wrapper,
+  .team-category .cate-flx .col.cat-4:active .text-wrapper {
+    transform: unset;
+    position: unset;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper a {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .team-category .cate-flx .col:hover {
+    margin-left: 50px;
+  }
+
+
+
+  .team-category .cate-flx .col:hover .text-wrapper .content p {
+    height: 100%;
+  }
+
+  .team-category .cate-flx .cat-1 .img img {
+    width: 96px;
+    height: 95px;
+  }
+
+  .team-category .cate-flx .col {
+    max-width: 250px;
+    min-height: 195px;
+    margin: auto;
+    margin-bottom: 30px;
+  }
+
+  .team-category .cate-flx .cat-2 .img img {
+    width: 80px;
+    height: 98px;
+  }
+
+  .team-category .cate-flx .cat-3 .img img {
+    width: 83px;
+    height: 104px;
+  }
+
+  .team-category .cate-flx .cat-4 .img img {
+    width: 90px;
+    height: 105px;
+  }
+
+  .team-mem {
+    margin-top: 100px;
+    margin-bottom: 45px;
+  }
+
+  .team-mem .team-flx {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img img {
+    max-width: 100px;
+    height: 124px;
+    margin-left: 18px;
+  }
+
+  .team-mem .team-flx .col .text-wrapper .img::after {
+    max-width: 133px;
+    height: 65px;
+    margin: auto;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper .img img {
+    width: 152px;
+    height: 152px;
+  }
+
+  .company-intro .bativie-intro .bg-color .container-fluidss {
+    max-width: 495px;
+    margin: auto;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper {
+    max-width: 515px;
+  }
+
+  .company-integrate .inte-flx {
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+  }
+
+  .company-integrate .inte-flx .col2 {
+    margin-right: 0%;
+    width: 100%;
+  }
+
+  .company-integrate .inte-flx .col2 .img {
+    width: 100%;
+    height: 466px;
+    transform: skewY(-7deg);
+    margin-top: -7%;
+  }
+
+  .company-integrate .inte-flx .col2 .img::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    background-color: var(--pink7b);
+    left: 0;
+    bottom: -15px;
+  }
+
+  .company-integrate .inte-flx .col2 .img::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    background-color: var(--yellow03);
+    left: 0;
+    bottom: 0;
+  }
+
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    max-width: 455px;
+    margin: auto;
+    margin-top: 90px;
+  }
+
+  .local-authorities .authorities {
+    margin-top: 0;
+  }
+
+  .local-authorities .img {
+    height: 500px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .local-authorities .authorities .bg-color {
+    max-width: 100%;
+  }
+
+  .local-authorities .authorities .bg-color {
+    max-width: 100%;
+    transform: skewY(-7deg);
+    margin-top: -7%;
+    margin-left: 0;
+  }
+
+  .local-authorities .authorities .auth-flx {
+    display: flex;
+    transform: unset;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .local-authorities .authorities .bg-color .container-fluidss {
+    max-width: 450px;
+    margin: auto;
+    transform: skewY(7deg);
+    margin-top: 55px;
+  }
+
+  .local-authorities .authorities .bg-color::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    right: 0;
+    background-color: var(--orange03);
+    top: unset;
+    bottom: 0;
+  }
+
+  .local-authorities .authorities .bg-color::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    right: 0;
+    background-color: var(--bluedf);
+    top: unset;
+    bottom: -15px;
+  }
+
+  .local-authorities .authorities .auth-flx .col.col2 {
+    margin-top: 13px;
+    max-width: 405px;
+  }
+
+  .code-culture .flx {
+    display: flex;
+    gap: 27px;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .code-culture .container-fluidss {
+    max-width: 485px;
+    margin: auto;
+  }
+
+  .code-culture {
+    margin: 45px 0 35px;
+  }
+
+  .com-education .edu-flx {
+    display: flex;
+    min-height: 475px;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .com-education .edu-flx .col1 {
+    margin-left: 0;
+    max-width: 100%;
+    transform: unset;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 93%, 0% 100%);
+  }
+
+  .com-education .edu-flx .col1 .img::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    background-color: var(--green46);
+    right: 0;
+    bottom: 25px;
+    transform: rotate(-2deg);
+  }
+
+  .com-education .edu-flx .col1 .img::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    background-color: var(--bluedf);
+    right: 0;
+    bottom: 40px;
+    transform: rotate(-2deg);
+  }
+
+  .com-education .edu-flx .col2 {
+    padding-left: 0;
+    margin-right: 0;
+    transform: unset;
+    margin-top: -5%;
+    display: unset;
+  }
+
+  .com-education .edu-flx .col2 .text-wrapper {
+    max-width: 438px;
+    transform: unset;
+    margin: auto;
+    margin-top: 65px;
+    margin-bottom: 40px;
+  }
+
+  .com-project {
+    margin-top: 30px;
+    overflow: clip;
+  }
+
+  .com-project .pro-flx {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .com-project .pro-flx .col2 {
+    transform: unset;
+    margin-right: 0%;
+    width: 100%;
+  }
+
+  .com-insertion {
+    margin-top: 80px;
+  }
+
+  .com-plateform .local-authorities .authorities .bg-color::before {
+    bottom: -30px;
+  }
+
+  .asked-us .us-flx {
+    display: flex;
+    align-items: start;
+    gap: 25px;
+    flex-direction: column;
+    margin-left: 30px;
+    height: 415px;
+    position: relative;
+    justify-content: center;
+  }
+
+  .asked-us .us-flx .col {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+  }
+
+  .asked-us .us-flx .col .bg-color {
+    height: 100%;
+    width: 227px;
+  }
+
+  .asked-us .us-flx .img1 {
+    max-width: 185px;
+    height: 55px;
+  }
+
+  .asked-us .us-flx .img2 {
+    max-width: 112px;
+    height: 112px;
+  }
+
+  .asked-us .us-flx .img3 {
+    width: 154px;
+    height: 81px;
+  }
+
+  .com-constraction .cons-flx {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .com-constraction .cons-flx .col.col1 {
+    width: 100%;
+  }
+
+  .com-constraction {
+    margin-top: 14px;
+    margin-bottom: 30px;
+    overflow: clip;
+  }
+
+  .com-constraction .cons-flx .col1 .img {
+    height: 538px;
+    transform: skewY(-7deg);
+    /* clip-path: polygon(0% 0%, 100% 0, 100% 93%, 0% 100%); */
+    margin-left: 0;
+    padding-right: 0;
+    border-bottom: 9px solid #e6007b;
+    padding-bottom: 8px;
+    border-right: unset;
+    margin-top: -7%;
+  }
+
+  .com-constraction .cons-flx .col1 .img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .com-constraction .cons-flx .col1 .img::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    background-color: var(--green46);
+    right: 0;
+    bottom: -25px;
+  }
+
+  .com-constraction .cons-flx .col1 .img::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 100%;
+    height: 9px;
+    background-color: var(--orange03);
+    right: 0;
+    bottom: -42px;
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 415px;
+    margin-left: 0;
+    margin-top: 90px;
+  }
+
+  .link-arrows .arrow-flx {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-direction: column;
+    row-gap: 72px;
+  }
+
+  .link-arrows .arrow-flx .img a,
+  .link-arrows .arrow-flx .img.img2 a,
+  .link-arrows .arrow-flx .img a,
+  .link-arrows .arrow-flx .img.img2 a,
+  .link-arrows .arrow-flx .img.img4 a,
+  .link-arrows .arrow-flx .img.img6 a {
+    flex-direction: row;
+    margin: unset;
+  }
+
+  .link-arrows .arrow-flx .img1,
+  .link-arrows .arrow-flx .img.img2,
+  .link-arrows .arrow-flx .img3,
+  .link-arrows .arrow-flx .img7,
+  .link-arrows .arrow-flx .img5 {
+    margin-top: unset;
+  }
+
+  .link-arrows {
+    margin-top: 53px;
+    margin-bottom: 84px;
+  }
+
+  .link-arrows .bg-color {
+    background-color: var(--bluedf);
+    width: 65px;
+    margin-top: 53px;
+    height: 100%;
+    margin-left: 50px;
+  }
+
+  .link-arrows .container-fluidss {
+    margin: 0;
+  }
+
+  .link-arrows .arrow-flx .img3 a,
+  .link-arrows .arrow-flx .img5 a,
+  .link-arrows .arrow-flx .img7 a {
+    flex-direction: row-reverse;
+  }
+
+  .link-arrows .arrow-flx .img p {
+    text-align: left;
+    width: 145px;
+  }
+
+  .link-arrows .arrow-flx .img1 {
+    margin-top: -33px !important;
+  }
+
+  .link-arrows .arrow-flx .img7 {
+    margin-bottom: -30px;
+  }
+
+  .ref-scroll .container-fluidss {
+    margin: unset;
+  }
+
+  .ref-scroll .heading {
+    margin-bottom: 26px;
+    margin-left: 105px;
+  }
+
+  .ref-scroll .text-wrapper .detail .det-flx {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    max-width: 250px;
+    margin: auto;
+  }
+
+  .ref-scroll .text-wrapper .detail .col.col1 {
+    padding-left: 15px;
+  }
+
+  .ref-scroll .text-wrapper .detail .col {
+    padding: 16px 0;
+    padding-right: 15px;
+    padding-left: 15px;
+    max-width: 240px;
+
+    border-right: unset;
+    border-bottom: 1px solid #e6007b;
+  }
+
+  .ref-scroll .text-wrapper .detail {
+    margin-top: 35px;
+  }
+
+  .ref-scroll .text-wrapper .detail .col:nth-last-child(1) {
+    border-bottom: unset;
+  }
+
+
+  .ref-scroll.services .text-wrapper .detail .det-flx .col {
+    border-right: unset;
+    border-bottom: 1px solid #8dbf46;
+  }
+
+  .ref-scroll.services .text-wrapper .detail .det-flx .col:nth-last-child(1) {
+    border-bottom: unset;
+  }
+
+  .ref-banner1 .heading {
+    display: flex;
+    align-items: start;
+    gap: 24px;
+    flex-direction: column;
+  }
+
+  .ref-banner1 .bg-color {
+    background-color: var(--green46);
+    padding: 40px 0;
+  }
+
+  .ref-banner1 .heading .svg-imgs {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+  }
+
+  .ref-banner1 .banner-flx {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 38px;
+    flex-direction: column;
+  }
+
+  .ref-banner1 .banner-flx .col {
+    border-right: unset;
+    padding: 0;
+  }
+
+  .ref-banner1 .container-fluidss {
+    max-width: 445px;
+    margin: auto;
+  }
+
+  .ref-scroll .text-wrapper .detail .col.col-up {
+    padding-left: 0;
+    border-bottom: 1px solid #f8ad03;
+    padding-bottom: 25px;
+    margin-bottom: 0;
+    border-right: unset !important;
+    max-width: 250px;
+    margin: auto;
+  }
+
+  .ref-scroll .text-wrapper .detail .col.col-up .content {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    flex-direction: column;
+  }
+
+  .ref-scroll.esseo .text-wrapper .detail .col {
+    border-right: unset;
+    border-bottom: 1px solid #f8ad03;
+  }
+
+  .ref-scroll.esseo .text-wrapper .detail .col:nth-last-child(1),
+  .ref-scroll.residence-1 .text-wrapper .detail .col:nth-last-child(1),
+  .ref-scroll.mission .text-wrapper .detail .col:nth-last-child(1),
+  .ref-scroll.plateaux .text-wrapper .detail .col:nth-last-child(1) {
+    border-bottom: unset;
+  }
+
+  .ref-scroll.residence-1 .text-wrapper .detail .col {
+    border-right: unset;
+    border-bottom: 1px solid #009edf;
+  }
+
+  .ref-scroll.mission .text-wrapper .detail .col {
+    border-right: unset;
+    border-bottom: 1px solid #8dbf46;
+  }
+
+  .ref-scroll.plateaux .text-wrapper .detail .col {
+    border-bottom: 1px solid #f8ad03;
+    border-right: unset;
+  }
+
+  .exp-intro .container-fluidss {
+    max-width: 475px;
+    margin: auto;
+  }
+
+  .exp-cate .bg-color .flx {
+    gap: 16px;
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .exp-cate .bg-color .flx .col .content .content-wrapper {
+    max-width: 129px;
+  }
+
+  .exp-cate .bg-color .flx .col .content {
+    max-width: 475px;
+    display: flex;
+    gap: 45px;
+  }
+
+  .exp-cate .bg-color .container-fluidss {
+    max-width: 305px;
+    margin: auto;
+  }
+
+  .exp-video1 .flx {
+    display: flex;
+    overflow: unset;
+    margin-left: 0;
+    margin-right: 0;
+    flex-direction: column;
+  }
+
+  .exp-video1 .flx .col.col1 {
+    min-height: 450px;
+    height: 100%;
+    transform: skewy(-7deg);
+    margin-top: 6%;
+    justify-content: center;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 60px;
+    transform: skewY(7deg);
+  }
+
+  .exp-video1 .flx .col.col2 {
+    transform: skewY(-7deg);
+    margin-bottom: -7%;
+  }
+
+  .btn-contact {
+    margin-left: 0;
+  }
+
+  .exp-video1 {
+    margin-top: 35px;
+  }
+
+  .exp-items .exp-flx {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    row-gap: 50px;
+    justify-content: center;
+  }
+
+  .exp-items .container-fluidss {
+    max-width: 700px;
+    margin: auto;
+  }
+
+  .exp-assurance .flx {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .exp-assurance .bg-color .container-fluidss {
+    max-width: 385px;
+    margin: auto;
+  }
+
+  .our-customer .cust-flx {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .our-customer .container-fluidss {
+    max-width: 350px;
+    margin: auto;
+  }
+
+  .our-customer .col2 .content {
+    margin-top: 30px;
+  }
+
+  .sponsorships .spon-flx {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-direction: column;
+  }
+
+  .sponsorships .container-fluidss {
+    max-width: 380px;
+    margin: auto;
+  }
+
+  .exp-video1 .flx .col.col2 .bg-video {
+    width: 100%;
+    height: 385px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (max-width:900px) {
+  .sidebar-open {
+    height: 59.8vh;
+  }
+
+  header .top-header .img img {
+    max-width: 200px;
+    height: 57px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 32px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img {
+    height: 435px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 30px;
+  }
+
+  .bativie-intro .bg-color .flx {
+    gap: 15px;
+  }
+
+  .mob-qualified .flx .img {
+    max-width: 100%;
+    transform: skewX(0);
+    transform: skewY(7deg);
+    margin-top: -7%;
+    height: 400px;
+  }
+
+  .heading h3 {
+    font-size: 18px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 430px;
+    margin-top: 0px;
+    line-height: 24px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 350px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper .content p {
+    margin-top: 5px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .team-category .cate-flx .col .content h4,
+  .team-mem .team-flx .col .text-wrapper .content p,
+  .team-mem .team-flx .col .text-wrapper .content h5,
+  .btn-contact,
+  .exp-items .exp-flx .col1 .img h4,
+  .exp-items .exp-flx .col1 p,
+  .exp-assurance .flx .col .img h4,
+  .our-customer .col2 .content p,
+  .ref-scroll .heading h2 span,
+  .ref-banner1 .banner-flx .col ul li,
+  .ref-banner1 .banner-flx .col p {
+    font-size: 16px;
+  }
+
+
+
+
+
+
+}
+
+@media (max-width:768px) {
+  .sidebar {
+    width: 108%;
+  }
+
+  .sidebar-open {
+    height: 50.2vh;
+  }
+
+  .close-icon {
+    top: 5px;
+  }
+
+  .sidebar-header {
+    padding: 0px;
+  }
+
+  .sidebar-menu li a {
+    font-size: 11px;
+  }
+
+
+  .hero-section .text-wrapper h1 {
+    font-size: 28px;
+  }
+
+  header .top-header .img img {
+    max-width: 185px;
+    height: 50px;
+  }
+
+  header {
+    min-height: 58px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 325px;
+    margin-left: 30px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 30px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 35px 30px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 30px;
+  }
+
+  .hero-section,
+  .hero-new .bg-img,
+  .contact-map iframe,
+  .hero-company .bg-img,
+  .team-hero .bg-img,
+  .ref-hero-slider .ref-slide .img {
+    height: 362px;
+  }
+
+  header.shadow .top-header .img {
+    margin-left: 30px;
+  }
+
+  header .top-header .img {
+    margin: 10px 30px 10px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 40px 30px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 40px 30px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 40px 30px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 40px 30px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 40px 20px 20px 30px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper p,
+  .horizontal-accordian .accordeon .link .full_content .full p,
+  .contact-us .bg-color .flx .text-wrapper p,
+  .contact-us .bg-color .flx .text-wrapper p strong,
+  .location-con .bg-color .flx .col p,
+  .member-con .flx .text-wrapper .content a,
+  .member-con .flx .text-wrapper .content p,
+  .social-media .flx .text-wrapper a,
+  .bativie-team .flx .col .text-wrapper p,
+  .exp-items .exp-flx .col1 p {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .bativie-intro .bg-color .flx .col .text-wrapper {
+    max-width: 350px;
+  }
+
+  .bativie-intro .bg-color .flx {
+    gap: 5px;
+    max-width: 350px;
+    margin: auto;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 28px;
+  }
+
+  .mob-qualified .flx .img {
+    height: 305px;
+  }
+
+  .mob-qualified .flx {
+    gap: 50px;
+  }
+
+  .heading h3 {
+    font-size: 16px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 350px;
+    margin-top: 0px;
+    line-height: 22px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p,
+  .economic-activity .flx .bg-color .text-wrapper .content p,
+  .news-program .new-flx .col1 .text-wrapper p,
+  .professional-team .flx p,
+  .professional-team .flx p span,
+  .company-integrate .inte-flx .col1 .text-wrapper p,
+  .local-authorities .authorities .auth-flx .col1 p,
+  .code-culture .flx .col2 p,
+  .com-education .edu-flx .col2 .text-wrapper p,
+  .com-project .pro-flx .col1 .text-wrapper p,
+  .com-constraction .cons-flx .col p,
+  .local-authorities .authorities .auth-flx ul li,
+  .com-plateform p,
+  .exp-cate .bg-color .flx .col p,
+  .exp-video1 .flx .col1 .content p,
+  .exp-items .exp-flx .col .text-content p,
+  .exp-assurance .flx .col .text-wrapper p,
+  .sponsorships .spon-flx .col.col1 .text-wrapper p {
+    font-size: 14px;
+  }
+
+  .mob-qualified .heading h3 {
+    margin-bottom: 20px;
+  }
+
+  footer .footer-flx {
+    row-gap: 30px;
+    flex-direction: column;
+  }
+
+  footer p,
+  footer a {
+    font-size: 12px;
+  }
+
+  footer .footer-flx .col1 {
+    order: 2;
+  }
+
+  footer .footer-flx .col2 {
+    order: 1;
+  }
+
+  footer .footer-flx .col3 {
+    order: 3;
+  }
+
+  footer .footer-flx .col1 .flx .sub-col .text-wrapper,
+  footer .footer-flx .col2 .flx .sub-col .text-wrapper {
+    gap: 10px;
+    align-items: center;
+  }
+
+  footer .footer-flx .col3 .flx .sub-col {
+    gap: 10px;
+    padding-right: 50px;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 50px;
+  }
+
+  footer .bg-color {
+    background-color: var(--green46);
+    padding: 40px 0;
+  }
+
+  footer .footer-flx .col.col1,
+  footer .footer-flx .col.col2 {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .news-program .new-flx .col2 .bg-color {
+    max-width: 225px;
+  }
+
+  .news-program .btn-learn-more {
+    margin-top: 24px;
+  }
+
+  .contact-us .bg-color .flx {
+    flex-direction: column;
+    gap: 20px;
+    max-width: 455px;
+    margin: auto;
+  }
+
+  .location-con .bg-color .flx .col .text-wrapper,
+  .member-con .flx .text-wrapper,
+  .social-media .flx .text-wrapper {
+    gap: 39px;
+  }
+
+  .location-con .bg-color .flx .col .img img {
+    width: 42px;
+    height: 55px;
+    object-fit: contain;
+  }
+
+  .member-con .flx .img img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+  }
+
+  .social-media .flx .img img {
+    width: 55px;
+    height: 50px;
+    object-fit: contain;
+  }
+
+  .location-con .bg-color .flx,
+  .member-con .flx,
+  .social-media .flx {
+    flex-direction: column;
+    max-width: 455px;
+    margin: auto;
+  }
+
+  .team-mem .team-flx {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .team-category .cate-flx .col .text-wrapper .content p {
+    font-size: 14px;
+    line-height: normal;
+    color: #7c7c7c;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 img {
+    width: 67px;
+    height: 68px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper .p1 {
+    align-items: unset;
+    margin-bottom: 10px;
+  }
+
+  .professional-team .flx .col-img .text-wrapper {
+    max-width: 325px;
+    margin-left: 0;
+    margin-top: 125px;
+  }
+
+  .professional-team .flx .col-img p:nth-child(3) {
+    max-width: 237px;
+    margin: auto;
+    margin-right: 0;
+  }
+
+  .professional-team .flx .col-color .content p img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .bativie-team .bg-color .flx {
+    max-width: 250px;
+  }
+
+  .professional-team .flx .col-color .content p span {
+    max-width: 225px;
+  }
+
+  .professional-team .flx .col-color .content p {
+    align-items: unset;
+  }
+
+  .team-category .cate-flx .col:hover .text-wrapper .content {
+    max-width: 100%;
+    width: 295px;
+  }
+
+  .bativie-intro .bg-color .flx {
+    gap: 5px;
+    max-width: 245px;
+    margin: auto;
+  }
+
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    max-width: 294px;
+    margin: auto;
+    margin-top: 90px;
+  }
+
+  .local-authorities {
+    margin-top: 37px;
+  }
+
+  .local-authorities .img {
+    height: 288px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .local-authorities .authorities .bg-color .container-fluidss {
+    max-width: 306px;
+    margin: auto;
+    transform: skewY(7deg);
+    margin-top: 36px;
+  }
+
+  .local-authorities .authorities .auth-flx .col.col2 {
+    margin-top: 13px;
+    max-width: 275px;
+  }
+
+  .code-culture .container-fluidss {
+    max-width: 294px;
+    margin: auto;
+  }
+
+  .com-education .edu-flx .col2 .text-wrapper {
+    max-width: 294px;
+    transform: unset;
+    margin: auto;
+    margin-top: 65px;
+    margin-bottom: 40px;
+  }
+
+  .com-project .pro-flx .col1 .text-wrapper {
+    max-width: 294px;
+  }
+
+  .com-project .pro-flx .col2 .img {
+    height: 356px;
+  }
+
+  .com-plateform .local-authorities .img {
+    height: 394px;
+  }
+
+  .local-authorities .authorities .auth-flx .col1 .text-wrapper,
+  .local-authorities .authorities .auth-flx .col.col2 {
+    max-width: 294px;
+  }
+
+  .com-plateform .local-authorities .authorities .heading h3 {
+    transform: skewX(-7deg);
+    margin-left: 0;
+  }
+
+  .btn-contact {
+    margin-top: 25px;
+  }
+
+  .com-insertion {
+    margin-top: 60px;
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 294px;
+    margin-left: 0;
+    margin-top: 90px;
+  }
+
+  .company-intro .bativie-intro .bg-color .container-fluidss {
+    max-width: 250px;
+    margin: auto;
+  }
+
+  .btn-contact {
+    height: 44px;
+    max-width: 155px;
+  }
+
+  .btn-contact::before {
+    height: 44px;
+  }
+
+  .asked-us .us-flx .heading {
+    margin-left: 0;
+  }
+
+  .asked-us .us-flx {
+    margin-left: 15px;
+  }
+
+  .ref-banner1 .container-fluidss {
+    max-width: 315px;
+    margin: auto;
+  }
+
+  .ref-banner1 .heading .svg-imgs img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+  }
+
+  .ref-banner1 .heading .svg-imgs {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .ref-scroll .heading {
+    margin-bottom: 26px;
+    margin-left: 85px;
+    margin-right: 30px;
+  }
+
+  .exp-intro .bativie-intro .bg-color .flx {
+    gap: 5px;
+    max-width: 315px;
+    margin: auto;
+  }
+
+  .exp-video1 .flx .col1 .content {
+    margin-top: 15px;
+    max-width: 305px;
+  }
+
+  .exp-items .exp-flx {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: end;
+    row-gap: 50px;
+    justify-content: center;
+  }
+
+  .exp-items .container-fluidss {
+    max-width: 250px;
+    margin: auto !important;
+  }
+
+  .exp-assurance .bg-color .container-fluidss {
+    max-width: 300px;
+    margin: auto;
+  }
+
+  .our-customer .container-fluidss {
+    max-width: 300px;
+    margin: auto;
+  }
+
+  .sponsorships .container-fluidss {
+    max-width: 305px;
+    margin: auto;
+  }
+
+  .sponsorships .spon-flx .col.col2 .flx img {
+    max-width: 125px;
+    height: 32px;
+    object-fit: cover;
+  }
+
+  .exp-video2 .exp-video1 .flx .col.col1 {
+    min-height: 375px;
+  }
+
+
+
+
+}
+
+@media (max-width:680px) {
+
+
+  .sidebar {
+    width: 116%;
+  }
+
+  .sidebar {
+    height: 20vh;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 25% 100%);
+  }
+
+  .sidebar-open {
+    height: 48.8vh;
+    clip-path: polygon(0 0, 100% 0, 100% 110%, 0% 15%);
+  }
+
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 350px;
+    margin: auto;
+  }
+
+  header .top-header .img img {
+    max-width: 165px;
+    height: 45px;
+  }
+
+  header {
+    min-height: 50px;
+  }
+
+  header .top-header .img {
+    margin: 6px 26px 6px;
+  }
+
+  .hc-nav-trigger {
+    right: 27px;
+    top: 11px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 24px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 255px;
+    margin-left: 26px;
+  }
+
+  .news-program .new-flx .col1 .text-wrapper,
+  .sponsorships .container-fluidss {
+    margin-left: 26px;
+  }
+
+
+  .exp-items .container-fluidss,
+  .exp-assurance .bg-color .container-fluidss {
+    margin-left: 26px;
+    margin-right: 26px;
+  }
+
+  .news .bg-color,
+  .our-ref .bg-color,
+  .our-customer .bg-color {
+    padding: 30px 26px;
+  }
+
+  .exp-video1 .flx .col.col1 .bg-color {
+    padding: 0 26px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 24px;
+  }
+
+  .bativie-intro .bg-color .flx {
+    gap: 5px;
+    max-width: 309px;
+    margin: auto;
+  }
+
+  .mob-qualified .flx .img {
+    height: 250px;
+  }
+
+  .mob-qualified .flx .col .text-wrapper p {
+    max-width: 295px;
+    margin-top: 0px;
+    line-height: 22px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 250px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper {
+    transform: skewY(7deg);
+    padding: 45px 0 30px;
+  }
+
+  .slider-trust .heading {
+    margin-bottom: 20px;
+  }
+
+  .slider-trust .slide .img {
+    max-width: 140px;
+    height: 75px;
+  }
+
+  footer .container-fluidss,
+  .mob-qualified .flx .col .text-wrapper,
+  .com-project .pro-flx .col1 .text-wrapper,
+  .company-integrate .inte-flx .col1 .text-wrapper {
+    margin-left: 26px;
+    margin-right: 25px;
+  }
+
+  .news-program {
+    position: relative;
+    min-height: 400px;
+  }
+
+  .news-program .new-flx .col2 .bg-color {
+    max-width: 135px;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    right: 0;
+  }
+
+  .news-program .new-flx .col.col1 {
+    width: 90%;
+    margin-top: 20px;
+  }
+
+  .news-program .new-flx .col {
+    flex: unset;
+  }
+
+  .news-program .new-flx .col2 .bg-color {
+    height: 100%;
+    z-index: -1;
+    clip-path: polygon(40% 0%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .news-program .heading {
+    max-width: 235px;
+  }
+
+  .news-program .btn-learn-more {
+    margin-top: 24px;
+    margin-bottom: 15px;
+  }
+
+  .contact-us .bg-color .flx {
+    flex-direction: column;
+    gap: 20px;
+    max-width: 306px;
+    margin: auto;
+  }
+
+  .location-con .bg-color .flx,
+  .member-con .flx,
+  .social-media .flx {
+    max-width: 306px;
+  }
+
+  .location-con .bg-color .flx .col .text-wrapper,
+  .member-con .flx .text-wrapper,
+  .social-media .flx .text-wrapper {
+    gap: 29px;
+  }
+
+  .location-con .bg-color .flx .col .img img {
+    width: 29px;
+    height: 41px;
+    object-fit: contain;
+  }
+
+  .member-con .flx .img img {
+    width: 41px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  .social-media .flx .img img {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+  }
+
+  .team-mem .team-flx {
+    grid-template-columns: 1fr;
+  }
+
+  .team-mem .container-fluidss {
+    margin-left: 59px;
+    margin-right: 40px;
+  }
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (max-width:580px) {
+  .menu-icon {
+    top: 5px;
+  }
+
+  .sidebar {
+    height: 16vh;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 30% 100%);
+  }
+
+  .menu-line {
+    width: 29px;
+    height: 3px;
+    background-color: #fff;
+    margin: 5px 0;
+  }
+
+  .sidebar-open {
+    height: 48.8vh;
+    clip-path: polygon(0 0, 100% 0, 100% 110%, 0% 15%);
+  }
+
+
+
+
+  footer .footer-flx .col3 .flx .sub-col {
+    padding-right: 35px;
+    padding-left: 35px;
+  }
+
+  header .top-header .img img {
+    max-width: 145px;
+    height: 40px;
+  }
+
+  .economic-activity .flx .bg-color .text-wrapper,
+  .horizontal-accordian .accordeon .link .full_content {
+    max-width: 295px;
+    margin: auto;
+  }
+
+
+
+
+
+
+
+
+}
+
+@media (max-width:480px) {
+  .sidebar-open {
+    height: 47.4vh;
+    clip-path: polygon(0 0, 100% 0, 100% 130%, 0% 14%);
+  }
+
+  header .top-header .img img {
+    max-width: 135px;
+    height: 35px;
+  }
+
+  header {
+    min-height: 40px;
+  }
+
+  .hc-nav-trigger {
+    right: 27px;
+    top: 5px;
+  }
+
+  header .top-header .img {
+    margin: 4px 26px 6px;
+  }
+
+  .hero-section .text-wrapper h1 {
+    font-size: 20px;
+  }
+
+  .hero-section .text-wrapper {
+    max-width: 220px;
+    margin-left: 26px;
+  }
+
+  .bativie-intro .bg-color {
+    background-color: var(--bluedf);
+    padding: 30px 26px;
+  }
+
+  .contact-us .bg-color,
+  .location-con .bg-color,
+  .member-con .bg-color,
+  .social-media .bg-color {
+    padding: 30px 26px;
+  }
+
+  .company-intro .bativie-intro .bg-color,
+  .bativie-team .bg-color,
+  .company-intro .bativie-intro .bg-color {
+    padding: 30px 26px;
+  }
+
+  .local-authorities .authorities .bg-color,
+  .com-actions .bg-color,
+  .local-authorities .authorities .bg-color {
+    padding: 30px 26px;
+  }
+
+  .professional-team .flx .col-color .bg-color {
+    padding: 30px 20px 20px 26px;
+  }
+
+  .bativie-intro .bg-color .flx .col .heading h2,
+  .horizontal-accordian .accordeon .link .heading h3,
+  .news .bg-color h1,
+  .contact-us .bg-color .flx .heading h1,
+  .bativie-team .flx .col .heading h1,
+  .com-actions .heading h4,
+  .our-customer .col2 .content .no,
+  .our-ref .heading h1 {
+    font-size: 22px;
+  }
+
+  .bativie-intro .bg-color .flx {
+    gap: 10px;
+  }
+
+  .mob-qualified .flx .img {
+    height: 224px;
+  }
+
+  .economic-activity .flx .col.col-img .img img {
+    height: 245px;
+  }
+
+  .slider-trust .slide .img {
+    max-width: 110px;
+    height: 70px;
+  }
+
+  .slider-trust {
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  footer p,
+  footer a {
+    font-size: 9px;
+    line-height: 16px;
+  }
+
+  footer .footer-flx .col2 .flx .sub-col .text-wrapper img,
+  footer .footer-flx .col3 .flx .sub-col img {
+    width: 22px;
+    height: 22px;
+  }
+
+  footer .footer-flx .col1 .flx .sub-col .text-wrapper img {
+    width: 19px;
+    height: 27px;
+  }
+
+  .asked-us .us-flx .col .bg-color {
+    height: 100%;
+    width: 180px;
+  }
+
+  .asked-us .us-flx .col .bg-color {
+    clip-path: polygon(20% 0%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .com-constraction .cons-flx .col .text-wrapper {
+    max-width: 294px;
+    margin-left: 0;
+    margin-top: 75px;
+  }
+
+
+
+
+
+
+
+
+}

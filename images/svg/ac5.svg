@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101.722" height="101.723" viewBox="0 0 101.722 101.723">
+    <defs>
+        <clipPath id="2qdg1ce0oa">
+            <path data-name="Rectangle 68" style="fill:none" d="M0 0h101.722v101.723H0z"/>
+        </clipPath>
+    </defs>
+    <g data-name="Group 284">
+        <g data-name="Group 283" style="clip-path:url(#2qdg1ce0oa)">
+            <path data-name="Path 267" d="M75.706 75.535h24.672v17.538m0 7.3H82.835m17.543-56.994V25.84h-49.69v17.543m-7.3-17.543H25.84m42.386 24.848H36.638M75.53 68.231V50.688h24.847v17.543M68.226.993H25.84v17.543m49.69 0V.993h24.847v17.543m-99.385 0V.993h17.544" transform="translate(.175 .175)" style="stroke-width:2.99px;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;fill:none"/>
+            <path data-name="Path 268" d="M75.532 96.652H.994V22.115h6.127a22.8 22.8 0 0 1 22.8 22.8 22.805 22.805 0 0 0 22.807 22.8 22.8 22.8 0 0 1 22.8 22.806z" transform="translate(.175 3.902)" style="fill:#fff"/>
+            <path data-name="Path 269" d="M75.532 96.652H.994V22.115h6.127a22.8 22.8 0 0 1 22.8 22.8 22.805 22.805 0 0 0 22.807 22.8 22.8 22.8 0 0 1 22.8 22.806z" transform="translate(.175 3.902)" style="stroke-width:1.987px;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;fill:none"/>
+        </g>
+    </g>
+</svg>

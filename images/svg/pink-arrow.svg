@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="79" viewBox="0 0 79 79">
+    <g data-name="Group 601">
+        <g data-name="Ellipse 16" transform="translate(7 7)" style="stroke:#fff;stroke-width:7px;fill:none">
+            <circle cx="32.5" cy="32.5" r="32.5" style="stroke:none"/>
+            <circle cx="32.5" cy="32.5" r="36" style="fill:none"/>
+        </g>
+        <g data-name="Ellipse 18" transform="translate(7 7)" style="fill:#e6007b;stroke:#fff;stroke-width:7px">
+            <circle cx="32.5" cy="32.5" r="32.5" style="stroke:none"/>
+            <circle cx="32.5" cy="32.5" r="36" style="fill:none"/>
+        </g>
+        <g data-name="Group 591">
+            <path data-name="Polygon 1" d="M20.5 0 41 21H0z" transform="rotate(180 30 31.5)" style="fill:#fff"/>
+            <path data-name="Rectangle 168" transform="translate(30 19)" style="fill:#fff" d="M0 0h19v28H0z"/>
+        </g>
+    </g>
+</svg>

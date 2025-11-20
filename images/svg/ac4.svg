@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135.613" height="99.259" viewBox="0 0 135.613 99.259">
+    <defs>
+        <clipPath id="it3jnh534a">
+            <path data-name="Rectangle 67" style="fill:none" d="M0 0h135.613v99.259H0z"/>
+        </clipPath>
+    </defs>
+    <g data-name="Group 282">
+        <g data-name="Group 281" style="clip-path:url(#it3jnh534a)">
+            <path data-name="Path 261" d="m69.18 98.11-.15.08-.05.03L1.04 60.97V41.6L68.6 79.57a1.019 1.019 0 0 0 .51.13v18.29z" style="fill:#fff"/>
+            <path data-name="Path 262" d="m69.18 98.11-.15.08-.05.03L1.04 60.97V41.6L64.3 81.416c.16.09-.511-3.219-.331-3.219l3.359 4.76 5.957-2.134-10.31 2.093L69.11 97.99z" style="stroke-linejoin:round;stroke-width:2.078px;stroke:#fff;stroke-linecap:round;fill:none"/>
+            <path data-name="Path 263" d="M134.57 41.45v19.52L69.18 98.11l-.07-.12V79.7a1 1 0 0 0 .53-.14z" style="fill:#fff"/>
+            <path data-name="Path 264" d="M134.57 41.45v19.52L69.18 98.11l-.07-.12V79.7a1 1 0 0 0 .53-.14z" style="stroke-linejoin:round;stroke-width:2.078px;stroke:#fff;stroke-linecap:round;fill:none"/>
+            <path data-name="Path 265" d="M134.57 41.45v-1.04l-.19-.12" style="stroke-linejoin:round;stroke-width:2.078px;stroke:#fff;stroke-linecap:round;fill:none"/>
+            <path data-name="Line 7" transform="translate(69.11 78.66)" style="stroke-miterlimit:10;stroke-width:2.127px;stroke:#fff;stroke-linecap:round;fill:none" d="M0 1.04V0"/>
+            <path data-name="Path 266" d="M135.1 39.51 107.83 23.3 68.88.15a1.029 1.029 0 0 0-1.07 0L.54 39.5a.764.764 0 0 0-.23.17 1.6 1.6 0 0 0-.22.31 1.136 1.136 0 0 0-.09.42 1.018 1.018 0 0 0 .1.45.936.936 0 0 0 .21.28 1.117 1.117 0 0 0 .24.19l.49.28L68.6 79.57a1.019 1.019 0 0 0 .51.13 1 1 0 0 0 .53-.14l64.93-38.11.02-.01a.984.984 0 0 0 .87-.51 1.014 1.014 0 0 0-.36-1.42M89.16 14.62l17.61 10.46 4.52 2.69-19.05 10.89-22.27-12.7 18.92-11.11a.608.608 0 0 0 .27-.23m.98 25.24L68.1 52.44 46.11 39.97l21.8-12.79zM68.34 2.25l18.84 11.21L67.9 24.78 48.61 13.79zM46.73 14.9a1.044 1.044 0 0 0 .42.44l18.68 10.65-21.8 12.8L24.66 27.8zM3.14 40.39l19.44-11.38L41.95 40 22.64 51.35zm21.59 12.14 19.32-11.34L66 53.64 46.5 64.77zm44.38 24.93-20.5-11.51L68.1 54.83l20.12 11.42zm21.18-12.43L70.2 53.64l22.04-12.59 19.74 11.25zm23.46-13.77a1.014 1.014 0 0 0-.49-.61L94.34 39.86l18.49-10.58a1.13 1.13 0 0 0 .39-.36l19.18 11.4z" style="fill:#fff"/>
+        </g>
+    </g>
+</svg>
